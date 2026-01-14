@@ -74,15 +74,6 @@ Data used in this project is taken from:
 - A small number of countries dominate total expenditure
 - Economic burden varies significantly across regions
 - India shows stable, long-term growth with controlled GDP burden
-
----
-
-## 📎 Use Cases
-- Defense and geopolitical analysis
-- Policy research
-- Data visualization portfolio
-- Academic and industry presentations
-
 ---
 
 ## 👤 Author
